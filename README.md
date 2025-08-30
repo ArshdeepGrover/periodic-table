@@ -29,5 +29,3 @@ A simple, interactive periodic table web application that displays element detai
 - Element Category
 - Symbol
 - Description
-
-Currently includes the first 20 elements of the periodic table.
