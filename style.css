@@ -430,3 +430,43 @@ h1 {
         width: 95%;
     }
 }
+
+/* Developer Credit Footer */
+.developer-credit {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+}
+
+.developer-credit p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    margin: 0;
+}
+
+.developer-credit a {
+    color: rgba(120, 219, 255, 0.9);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.developer-credit a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(120, 219, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+    .developer-credit {
+        margin-top: 30px;
+        padding: 15px;
+    }
+    
+    .developer-credit p {
+        font-size: 12px;
+    }
+}

@@ -29,3 +29,7 @@ A simple, interactive periodic table web application that displays element detai
 - Element Category
 - Symbol
 - Description
+
+## Developer
+
+Developed & maintained with ❤️ by [Arshdeep Singh](https://www.arshdeepsingh.info?utm_source=interactive-periodic-table&utm_medium=readme&utm_campaign=developer_credit&utm_content=readme_link)
